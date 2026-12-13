@@ -1,0 +1,30 @@
+[
+  {
+    "text": "你好，今天天气怎么样",
+    "score": 0.33,
+    "label": "偏消极",
+    "pinyin": "nǐ hǎo ， jīn tiān tiān qì zěn me yàng",
+    "created_at": "2026-12-13T03:34:02+00:00"
+  },
+  {
+    "text": "你在干什么",
+    "score": 0.25,
+    "label": "偏消极",
+    "pinyin": "nǐ zài gàn shén me",
+    "created_at": "2026-12-13T03:44:23+00:00"
+  },
+  {
+    "text": "你在干什么",
+    "score": 0.25,
+    "label": "偏消极",
+    "pinyin": "nǐ zài gàn shén me",
+    "created_at": "2026-12-13T04:52:33+00:00"
+  },
+  {
+    "text": "你在干什么",
+    "score": 0.25,
+    "label": "偏消极",
+    "pinyin": "nǐ zài gàn shén me",
+    "created_at": "2026-12-13T04:52:34+00:00"
+  }
+]
